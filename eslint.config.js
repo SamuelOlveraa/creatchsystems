@@ -26,7 +26,7 @@ export default tseslint.config(
     extends: [js.configs.recommended, ...tseslint.configs.recommended],
 
     // Aplica esta configuración solo a archivos con extensión .ts o .tsx
-    files: ['**/*.{ts,tsx}'],
+    files: ['src/**/*.{ts,tsx}'],
 
     // Define opciones del lenguaje
     languageOptions: {
@@ -50,6 +50,16 @@ export default tseslint.config(
         'warn',                        // Nivel de advertencia: muestra warning pero no bloquea el build
         { allowConstantExport: true }, // Permite exportaciones constantes como válidas
       ],
+    },
+  },
+
+  // Tercer objeto: configuración para funciones serverless en /api
+  {
+    extends: [js.configs.recommended, ...tseslint.configs.recommended],
+    files: ['api/**/*.ts'],
+    languageOptions: {
+      ecmaVersion: 2022,
+      globals: globals.node,
     },
   }
 );

@@ -47,3 +47,4 @@ coverage/
 # Archivos de despliegue temporales
 .vercel/
 .netlify/
+*.tsbuildinfo
