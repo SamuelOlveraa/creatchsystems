@@ -104,9 +104,11 @@ const Testimonials: React.FC = () => {
           </div>
 
           <div className="flex justify-center mt-8 gap-2">
-            {testimonials.map((_, index) => (
+            {testimonials.map((t, index) => (
               <button
-                key={index}
+                key={t.name}
+                type="button"
+                aria-label={`Ver testimonio ${index + 1}`}
                 onClick={() => setCurrent(index)}
                 className={`w-3 h-3 rounded-full transition-all ${
                   index === current ? 'bg-secondary w-6' : 'bg-light-dark/30'
@@ -116,6 +118,8 @@ const Testimonials: React.FC = () => {
           </div>
 
           <button 
+            type="button"
+            aria-label="Testimonio anterior"
             className="absolute top-1/2 -translate-y-1/2 left-0 lg:-left-12 w-10 h-10 rounded-full bg-primary border border-secondary/30 flex items-center justify-center text-secondary transition-all hover:bg-secondary hover:text-primary"
             onClick={prev}
           >
@@ -123,6 +127,8 @@ const Testimonials: React.FC = () => {
           </button>
           
           <button 
+            type="button"
+            aria-label="Siguiente testimonio"
             className="absolute top-1/2 -translate-y-1/2 right-0 lg:-right-12 w-10 h-10 rounded-full bg-primary border border-secondary/30 flex items-center justify-center text-secondary transition-all hover:bg-secondary hover:text-primary"
             onClick={next}
           >
