@@ -52,7 +52,7 @@
   }
 
   .section-title {
-    @apply font-orbitron text-3xl md:text-4xl text-center mb-12 relative text-white;
+    @apply font-orbitron text-3xl md:text-4xl text-center mb-12 relative pb-4 text-white;
   }
 
   .section-title::after {
@@ -61,15 +61,15 @@
   }
 
   .card {
-    @apply rounded-xl p-6 transition-all duration-300 bg-dark-light backdrop-blur-sm border border-primary hover:border-light text-black shadow-lg;
+    @apply rounded-xl p-6 transition-all duration-300 bg-dark-light backdrop-blur-sm border border-primary hover:border-light text-white shadow-lg;
   }
 
   .glass-effect {
-    @apply bg-dark-light backdrop-blur-md border border-white;
+    @apply bg-dark-light/90 backdrop-blur-md border-b border-white/10;
   }
 
   .tech-gradient {
-    background: linear-gradient(135deg, #000000 0%, #000000 100%);
+    background: linear-gradient(135deg, #000000 0%, #060B17 100%);
   }
 
   .tech-gradient-text {
@@ -83,28 +83,5 @@
   .grid-pattern {
     background-size: 20px 20px;
     @apply bg-grid-pattern;
-  }
-}
-
-/* -------------------- Utilities Layer -------------------- */
-@layer utilities {
-  .text-light-soft {
-    color: #eaeaea; /* Blanco azulado suave */
-  }
-
-  .text-light-subtle {
-    color: #000000; /* Alternativa aún más clara si necesitas más brillo */
-  }
-
-  .bg-dark-light {
-    background-color: #00427c; /* Variante clara del fondo principal */
-  }
-
-  .bg-dark-darker {
-    background-color: #000000; /* Más oscuro para overlays o secciones profundas */
-  }
-
-  .border-light-subtle {
-    border-color: #000000;
   }
 }
